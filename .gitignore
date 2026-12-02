@@ -2,5 +2,6 @@ data/baseline/
 data/markov/
 data/kernel/
 results/
+figures/
 __pycache__/
 .venv/
